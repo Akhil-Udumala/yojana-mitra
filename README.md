@@ -20,6 +20,3 @@ See `design.md` for detailed architecture.
 
 ## Requirements
 See `requirements.md` for functional specifications.
-
-## Hackathon
-AI for Bharat 2025 | Student Track | Problem 03
